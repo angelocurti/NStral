@@ -1,0 +1,11 @@
+{
+  "patch_size": 32,
+  "d_model": 384,
+  "num_heads": 6,
+  "mlp_hidden_dim": 1024,
+  "block_schedule": ["time", "time", "time", "time_variate"],
+  "rope_theta": 10000.0,
+  "rope_partial_factor": 0.5,
+  "norm_eps": 1e-06,
+  "minimum_scale": 1e-06
+}
