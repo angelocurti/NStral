@@ -1,0 +1,12 @@
+# Python 3.11. The versions the encoder is trained and scored with; scripts/setup.sh installs them.
+torch==2.14.1
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+pandas==2.3.3
+pyarrow==25.0.1
+threadpoolctl==3.7.0
+safetensors==0.8.0
+huggingface_hub>=0.25
+pytest>=8
+cafe-benchmark @ git+https://github.com/Forgis-Labs/CAFE@6804f58843ab113b29b2e5f9acab588ce9ba9f50
