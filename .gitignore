@@ -1,0 +1,26 @@
+# data, weights and results
+/data/
+/weights/
+/runs/
+/external/
+/corpus/
+/logs/
+/submissions/
+
+# drafts and one-off analyses, kept locally
+/release/
+/experiments/
+
+# environments and caches
+/.venv/
+/.hf/
+/.uv-cache/
+/.claude/
+__pycache__/
+.pytest_cache/
+
+# keys and settings of one machine
+/.ssh/
+.env
+*.pem
+*ed25519*
