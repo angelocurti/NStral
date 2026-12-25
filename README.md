@@ -110,7 +110,10 @@ campaigns or belong to a database of the development series.
 - **Prior knowledge.** Two ideas, the absolute level and training with many sensors, came from published per-dataset scores and from
   the description of the datasets.
 
-## Credits
+## Licence and credits
+
+The code is released under the [Apache License 2.0](LICENSE). The public recordings used for training have licences of their own,
+listed above.
 
 The blocks follow Timestral by Mistral AI (Apache-2.0), two of the training terms follow Kabosu-0.6M (Apache-2.0), and the scoring
 scripts build on CAFE by Forgis (MIT). Details and licence texts: [THIRD_PARTY.md](THIRD_PARTY.md).
